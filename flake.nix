@@ -31,7 +31,7 @@
     };
 
     cl-weave = {
-      url = "github:nerima-lisp/cl-weave/v1.4.0";
+      url = "github:nerima-lisp/cl-weave/v1.7.0";
       flake = false;
     };
 
@@ -68,6 +68,7 @@
     let
       systems = [
         "x86_64-linux"
+        "aarch64-darwin"
       ];
 
       # orgsite and treefmt finish in seconds; 300 s stops a hung command
