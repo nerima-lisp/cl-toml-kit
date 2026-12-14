@@ -1,0 +1,19 @@
+#+TITLE: cl-toml-kit
+=cl-toml-kit= is a Common Lisp TOML v1.1.0 reader and writer for SBCL. It maps TOML documents to a native Lisp value model: =equal= hash tables for tables, simple vectors for arrays, signed 64-bit integers and double floats for numbers, an opaque sentinel for =false=, and the four cl-date-kit types for dates and times. Failures signal typed conditions: parse errors carry source coordinates and optional expected-input and path details, while encoding errors carry a message and optional value path.
+
+#+begin_src lisp
+(cl-toml-kit:encode (cl-toml-kit:parse "title = \"TOML\""))
+;; TOML output (the returned string ends with a newline):
+;; title = "TOML"
+#+end_src
+
+* Next steps
+- [[file:getting-started.org][Getting Started]]: install with Nix or ASDF and read your first document.
+- [[file:guide/data-model.org][Data Model]]: how each TOML value maps to Lisp.
+- [[file:guide/reader.org][Reader]]: parsing strings and files.
+- [[file:guide/writer.org][Writer]]: encoding values as TOML text.
+- [[file:guide/troubleshooting.org][Troubleshooting]]: answers to common questions.
+- [[file:reference/api.org][API reference]]: every exported symbol.
+- [[file:reference/conditions.org][Conditions]]: the typed conditions and their readers.
+- [[file:reference/compatibility.org][Compatibility]]: the compatibility promise.
+- [[file:reference/architecture.org][Architecture]]: how the reader and writer are built.

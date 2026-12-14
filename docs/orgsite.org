@@ -1,0 +1,18 @@
+#+TITLE: cl-toml-kit
+#+DESCRIPTION: Common Lisp toolkit for parsing and emitting TOML
+#+SITE_URL: https://nerima-lisp.github.io/cl-toml-kit/
+#+REPO_URL: https://github.com/nerima-lisp/cl-toml-kit
+
+- [[file:src/index.org][Home]]
+- [[file:src/getting-started.org][Getting Started]]
+- Guide
+  - [[file:src/guide/data-model.org][Data Model]]
+  - [[file:src/guide/reader.org][Reader]]
+  - [[file:src/guide/writer.org][Writer]]
+  - [[file:src/guide/troubleshooting.org][Troubleshooting]]
+- Reference
+  - [[file:src/reference/api.org][API]]
+  - [[file:src/reference/architecture.org][Architecture]]
+  - [[file:src/reference/conditions.org][Conditions]]
+  - [[file:src/reference/compatibility.org][Compatibility]]
+  - [[file:src/reference/benchmarks.org][Benchmarks]]
