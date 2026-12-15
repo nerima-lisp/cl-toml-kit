@@ -41,7 +41,7 @@
     };
 
     paredit-cli = {
-      url = "github:nerima-lisp/paredit-cli/v1.7.1";
+      url = "github:nerima-lisp/paredit-cli/v1.7.5";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
